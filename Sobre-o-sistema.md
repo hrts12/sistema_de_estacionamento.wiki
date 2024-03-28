@@ -1,14 +1,14 @@
 # Bem vindo!
-Aqui documentarei atualizações do sistema e projetos de aprimoramento do mesmo.
+_Aqui documentarei atualizações do sistema e projetos de aprimoramento do mesmo_.
 
 ## ultimas atualizações:
-- digrama de classe adicionado.
-- diagrama de uso adicionado.
-- releitura da documentação de requisitos.
+- _digrama de classe adicionado_.
+- _diagrama de uso adicionado_.
+- _releitura da documentação de requisitos_.
 
 ## futuras atualizações:
-- tela de abertura do sistema principal.
-- sistema de reconhecimento de placas adicionado no sistema principal.
+- _tela de abertura do sistema principal_.
+- _sistema de reconhecimento de placas adicionado no sistema principal_.
 
 ## ps: 
-- sistema principal é o sistema main do estacionamento.
+- _sistema principal é o sistema **main** do estacionamento_.
